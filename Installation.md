@@ -1,6 +1,6 @@
 # Installation
 
-last update: Feb. 17t, 2023
+last update: Feb. 17th, 2023
 
 The following installation procedure was used by the author. It was tested on:
 * Raspberry Pi Zero
