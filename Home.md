@@ -15,9 +15,5 @@ The latest Raspberry Pi OS uses the new [libcamera](https://www.raspberrypi.com/
 
 Indi_pylibcamera was made for cameras directly connected to the CSI port of Raspberry Pi (using a flat band cable). It is tested with HQ and V1 cameras. Likely it will also work with V2 camera and others directly connected to the CSI port. Most likely it will not work with web cams and other USB connected cameras: although supported by libcamera these cameras do not allow access to raw data and hardware controls.
 
-Detailed installation instructions can be found on page [[Installation]]. After installation you can start the INDI server on your Raspberry Pi with:
-```
-cd ~/Projects/indi_pylibcamera
-indiserver -v ./indi_pylibcamera.py
-```
+Detailed installation instructions can be found in the [README.md](https://github.com/scriptorron/indi_pylibcamera/blob/main/README.md).
 
